@@ -1,0 +1,55 @@
+#kiro-ai-launcher, #kiro-ai-panel, #kiro-ai-panel * { box-sizing: border-box; }
+#kiro-ai-launcher {
+  all: initial; position: fixed !important; z-index: 2147483646 !important;
+  right: 16px !important; bottom: calc(18px + env(safe-area-inset-bottom, 0px)) !important;
+  width: 58px !important; height: 58px !important; border-radius: 50% !important;
+  display: flex !important; align-items: center !important; justify-content: center !important;
+  background: linear-gradient(145deg,#1689f8,#0755c9) !important; color: white !important;
+  box-shadow: 0 5px 20px #0755c966 !important; border: 2px solid white !important;
+  cursor: pointer !important; font: 28px/1 sans-serif !important;
+  -webkit-tap-highlight-color: transparent;
+}
+#kiro-ai-launcher span { font: 27px/1 sans-serif !important; }
+#kiro-ai-panel {
+  display: none; position: fixed !important; z-index: 2147483647 !important;
+  right: 12px !important; bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
+  width: min(390px, calc(100vw - 24px)) !important; max-height: min(76vh, 650px) !important;
+  overflow: auto !important; background: #fff !important; color: #172b4d !important;
+  border: 1px solid #d8e6f7 !important; border-radius: 20px !important;
+  box-shadow: 0 14px 45px #092b5540 !important; direction: rtl !important;
+  font: 14px/1.6 system-ui, sans-serif !important; text-align: right !important;
+}
+#kiro-ai-panel.kiro-open { display: block !important; }
+#kiro-ai-panel .kiro-head {
+  display:flex; align-items:center; justify-content:space-between; padding:14px 16px;
+  color:#fff; background:linear-gradient(120deg,#0878e8,#064bb5);
+  position:sticky; top:0; z-index:2;
+}
+#kiro-ai-panel .kiro-brand { display:flex; gap:10px; align-items:center; }
+#kiro-ai-panel .kiro-brand strong { display:block; font-size:17px; }
+#kiro-ai-panel .kiro-brand small { display:block; opacity:.9; font-size:11px; }
+#kiro-ai-panel .kiro-mark { font-size:25px; }
+#kiro-ai-panel .kiro-close { border:0; background:transparent; color:#fff; font-size:27px; padding:0 5px; cursor:pointer; }
+#kiro-ai-panel .kiro-body { padding:15px; }
+#kiro-ai-panel .kiro-notice { background:#fff6df; color:#805500; border:1px solid #f4dfa9; padding:9px 11px; border-radius:11px; font-size:12px; }
+#kiro-ai-panel .kiro-help { color:#52657f; margin:12px 0; }
+#kiro-ai-panel .kiro-primary {
+  width:100%; border:0; border-radius:11px; padding:12px; margin:7px 0;
+  background:#0878e8; color:white; font-weight:700; font-size:14px; cursor:pointer;
+}
+#kiro-ai-panel .kiro-primary:disabled { opacity:.6; }
+#kiro-ai-panel .kiro-label { display:block; margin:12px 0 5px; font-weight:700; }
+#kiro-ai-panel textarea {
+  display:block; width:100%; resize:vertical; border:1px solid #cbd9e9;
+  border-radius:11px; padding:10px; color:#172b4d; background:#fbfdff;
+  font:14px/1.6 system-ui,sans-serif; outline-color:#1689f8;
+}
+#kiro-ai-panel .kiro-status { color:#52657f; font-size:12px; margin:8px 0; }
+#kiro-ai-panel .kiro-error { color:#b42318; }
+#kiro-ai-panel .kiro-answer { white-space:pre-wrap; overflow-wrap:anywhere; background:#f1f7ff; border:1px solid #d9eaff; border-radius:12px; padding:12px; margin-top:8px; color:#17385f; }
+#kiro-ai-panel .kiro-settings { width:100%; border:1px solid #cbd9e9; border-radius:10px; padding:9px; background:#fff; color:#075bbd; margin-top:10px; cursor:pointer; }
+#kiro-ai-panel .kiro-privacy { display:block; color:#73839a; font-size:10px; margin-top:10px; }
+@media (max-width:420px) {
+  #kiro-ai-panel { right:8px !important; width:calc(100vw - 16px) !important; bottom:calc(84px + env(safe-area-inset-bottom, 0px)) !important; }
+  #kiro-ai-launcher { right:14px !important; }
+}

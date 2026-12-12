@@ -1,0 +1,53 @@
+{
+  "manifest_version": 2,
+  "name": "Kiro AI – مساعد التدريب",
+  "version": "1.0.0",
+  "description": "يساعدك على فهم الأسئلة التدريبية التي تحددها بنفسك على SPRIX.",
+  "icons": {
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "optional_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "kiro-ai-sprix@example.org",
+      "strict_min_version": "120.0"
+    },
+    "gecko_android": {
+      "strict_min_version": "120.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://sprix-portal.com/*",
+        "https://*.sprix-portal.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
