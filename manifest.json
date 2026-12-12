@@ -3,10 +3,7 @@
   "name": "Kiro AI – مساعد التدريب",
   "version": "1.0.0",
   "description": "يساعدك على فهم الأسئلة التدريبية التي تحددها بنفسك على SPRIX.",
-  "icons": {
-    "48": "icons/icon48.png",
-    "96": "icons/icon96.png"
-  },
+
   "permissions": [
     "storage"
   ],
