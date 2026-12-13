@@ -32,10 +32,9 @@
     }
   },
   "content_scripts": [
-    {
-      "matches": [
-        "https://sprix-portal.com/*",
-        "https://*.sprix-portal.com/*"
+    {"matches": [
+  "<all_urls>"
+], 
       ],
       "js": [
         "content.js"
